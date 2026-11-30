@@ -1,0 +1,25 @@
+
+.alert-box {
+  background-color: #0000cd;
+  Color: black;
+  font-weight: bold;
+  border:2px black;
+}
+.alert-box2 {
+  background-color: green;
+  Color: black;
+  font-weight: bold;
+}
+.box {
+  height:30px;
+  margin:5px;
+  border:1px solid black;
+  border-radius:5px;
+  box-shadow: 5px 5px 10px 2px rgba(0, 0, 0, 0.3);
+}
+.col1 {
+  background-color: #6495ed;
+}
+.col2 {
+  background-color: #d3d3d3;
+}
